@@ -143,3 +143,4 @@ class Database:
     # ──────────────────────────────────────────
     def close(self):
         self.client.close()
+
