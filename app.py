@@ -362,3 +362,5 @@ class UserManagementApp(tk.Tk):
 if __name__ == "__main__":
     app = UserManagementApp()
     app.mainloop()
+# End of app.py
+print("Application closed.")
